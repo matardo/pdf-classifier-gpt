@@ -1,0 +1,17 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Env file (API keys, secrets)
+.env
+
+# Input PDFs & output Excel (local only)
+data/input/*
+data/output/*
+
+# but keep placeholder readme files
+!data/input/README.txt
+!data/output/README.txt
